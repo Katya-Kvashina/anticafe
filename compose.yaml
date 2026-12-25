@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: study
+      POSTGRES_PASSWORD: study_local_only
+      POSTGRES_DB: anticafe_study
+    ports:
+      - "127.0.0.1:15432:5432"
+    volumes:
+      - anticafe_db:/var/lib/postgresql/data
+      - ./sql/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./sql/02_seed.sql:/docker-entrypoint-initdb.d/02_seed.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U study -d anticafe_study"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+volumes:
+  anticafe_db:

@@ -1,0 +1,12 @@
+id,arrival,size,duration,tariff
+1,0,2,60,standard
+2,0,6,95,capped
+3,3,3,155,capped
+4,5,2,45,standard
+5,7,5,80,standard
+6,10,1,30,standard
+7,20,3,70,standard
+8,40,2,60,capped
+9,60,4,45,standard
+10,60,2,165,capped
+11,96,7,30,standard

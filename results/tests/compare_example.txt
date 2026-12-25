@@ -1,0 +1,7 @@
+MATCH best_timeline.csv: 15 rows
+MATCH best_visits.csv: 11 rows
+MATCH first_timeline.csv: 16 rows
+MATCH first_visits.csv: 11 rows
+MATCH worst_timeline.csv: 15 rows
+MATCH worst_visits.csv: 11 rows
+Matched 6/6 CSV files

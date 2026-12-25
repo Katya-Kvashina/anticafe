@@ -1,0 +1,13 @@
+PASS strategies
+PASS no_table
+PASS standard
+PASS cap
+PASS invalid_price
+PASS payment_retry
+PASS bad_end
+PASS departure_priority
+PASS reject_overlap
+PASS tie_break
+PASS empty_scenario
+PASS validation
+12 tests passed

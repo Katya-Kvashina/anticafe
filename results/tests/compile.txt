@@ -1,0 +1,1 @@
+Java sources compiled successfully (exit code 0).

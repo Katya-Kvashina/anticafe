@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="09_components" name="Компоненты программного прототипа">
+    <mxGraphModel page="1" pageWidth="1380" pageHeight="740" grid="1" gridSize="10" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="scenario" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#e9f1f8;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;«artifact»&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;Входные CSV&lt;br&gt;requests.csv · tables.csv&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=18;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="480" y="40" width="420" height="96" />
+        </mxCell>
+        <mxCell id="python" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#e6f5f2;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;«component» Python&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;main.py · simulator.py&lt;br&gt;allocation.py&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=18;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="80" y="225" width="350" height="114" />
+        </mxCell>
+        <mxCell id="java" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#e6f5f2;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;«component» Java&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;Main · Simulator&lt;br&gt;Strategy · Tariff · Visit&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=18;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="950" y="225" width="350" height="114" />
+        </mxCell>
+        <mxCell id="pout" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#e9f1f8;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;«artifact»&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;Результаты Python (CSV)&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=17;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="80" y="415" width="350" height="88" />
+        </mxCell>
+        <mxCell id="jout" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#e9f1f8;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;«artifact»&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;Результаты Java (CSV)&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=17;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="950" y="415" width="350" height="88" />
+        </mxCell>
+        <mxCell id="cmp" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#fff3dc;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;«component»&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;Сравнение CSV&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=17;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="535" y="415" width="310" height="88" />
+        </mxCell>
+        <mxCell id="ana" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#fff3dc;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;«component»&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;Аналитика Matplotlib&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=17;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="80" y="575" width="350" height="88" />
+        </mxCell>
+        <mxCell id="db" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#e9f1f8;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;«database» PostgreSQL&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;Отдельная физическая модель&lt;br&gt;SQL-скрипты и представления&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=17;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="950" y="570" width="350" height="110" />
+        </mxCell>
+        <mxCell id="note0" value="Симуляторы работают в памяти; подключение к СУБД отложено." style="text;html=0;strokeColor=none;fillColor=none;align=left;fontSize=13;fontColor=#21384a;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="470" y="670" width="467.48" height="26" />
+        </mxCell>
+        <mxCell id="edge0" value="вход" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=open;endFill=0;dashed=1;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.16666666666666666;exitY=1.0;entryX=0.5;entryY=0.0;" edge="1" parent="1" source="scenario" target="python">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="255" y="136" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge1" value="вход" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=open;endFill=0;dashed=1;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.8333333333333334;exitY=1.0;entryX=0.5;entryY=0.0;" edge="1" parent="1" source="scenario" target="java">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1125" y="136" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" edge="1" parent="1" source="python" target="pout">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" edge="1" parent="1" source="java" target="jout">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=open;endFill=0;dashed=1;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="pout" target="cmp">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=open;endFill=0;dashed=1;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.5;entryX=1.0;entryY=0.5;" edge="1" parent="1" source="jout" target="cmp">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" edge="1" parent="1" source="pout" target="ana">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

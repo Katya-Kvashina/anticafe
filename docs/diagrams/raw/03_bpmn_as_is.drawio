@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="03_bpmn_as_is" name="AS-IS · Обслуживание компании">
+    <mxGraphModel page="1" pageWidth="1770" pageHeight="655" grid="1" gridSize="10" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame0" value="ПОСЕТИТЕЛИ (внешний участник)" style="rounded=0;whiteSpace=wrap;html=0;verticalAlign=top;align=left;spacing=12;fontStyle=1;fontSize=16;fillColor=#f0f3f5;strokeColor=#acbbc7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="35" y="25" width="1700" height="65" />
+        </mxCell>
+        <mxCell id="frame1" value="АНТИКАФЕ · Администратор" style="rounded=0;whiteSpace=wrap;html=0;verticalAlign=top;align=left;spacing=12;fontStyle=1;fontSize=16;fillColor=#f7fafc;strokeColor=#acbbc7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="35" y="130" width="1700" height="490" />
+        </mxCell>
+        <mxCell id="start" value="✉" style="whiteSpace=wrap;html=0;fillColor=#e6f5f2;strokeColor=#506a7d;fontColor=#21384a;fontSize=23;strokeWidth=1.7;shape=ellipse;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="88" y="260" width="46" height="46" />
+        </mxCell>
+        <mxCell id="check" value="Проверить столы&#10;вручную" style="whiteSpace=wrap;html=0;fillColor=#e9f1f8;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="180" y="246" width="175" height="76" />
+        </mxCell>
+        <mxCell id="gate" value="X" style="whiteSpace=wrap;html=0;fillColor=#fff3dc;strokeColor=#506a7d;fontColor=#21384a;fontSize=24;strokeWidth=1.7;shape=rhombus;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="242" width="84" height="84" />
+        </mxCell>
+        <mxCell id="refuse" value="Сообщить&#10;об отказе" style="whiteSpace=wrap;html=0;fillColor=#fcebea;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="530" y="165" width="165" height="72" />
+        </mxCell>
+        <mxCell id="fail" value="" style="whiteSpace=wrap;html=0;fillColor=#fcebea;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;shape=ellipse;strokeWidth=3.2;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="183" width="36" height="36" />
+        </mxCell>
+        <mxCell id="open" value="Записать вход,&#10;тариф и стол" style="whiteSpace=wrap;html=0;fillColor=#e9f1f8;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="530" y="246" width="170" height="76" />
+        </mxCell>
+        <mxCell id="wait" value="✉" style="whiteSpace=wrap;html=0;fillColor=#e6f5f2;strokeColor=#506a7d;fontColor=#21384a;fontSize=23;strokeWidth=1.7;shape=ellipse;shape=doubleEllipse;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="748" y="260" width="46" height="46" />
+        </mxCell>
+        <mxCell id="endtime" value="Записать&#10;время выхода" style="whiteSpace=wrap;html=0;fillColor=#e9f1f8;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="840" y="246" width="170" height="76" />
+        </mxCell>
+        <mxCell id="calc" value="Рассчитать&#10;стоимость вручную" style="whiteSpace=wrap;html=0;fillColor=#e9f1f8;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1055" y="246" width="190" height="76" />
+        </mxCell>
+        <mxCell id="pay" value="Принять&#10;оплату" style="whiteSpace=wrap;html=0;fillColor=#e9f1f8;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1290" y="246" width="150" height="76" />
+        </mxCell>
+        <mxCell id="paid" value="X" style="whiteSpace=wrap;html=0;fillColor=#fff3dc;strokeColor=#506a7d;fontColor=#21384a;fontSize=24;strokeWidth=1.7;shape=rhombus;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1480" y="242" width="84" height="84" />
+        </mxCell>
+        <mxCell id="retry" value="Предложить&#10;повторить оплату" style="whiteSpace=wrap;html=0;fillColor=#e9f1f8;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1290" y="390" width="150" height="76" />
+        </mxCell>
+        <mxCell id="close" value="Закрыть запись,&#10;освободить стол" style="whiteSpace=wrap;html=0;fillColor=#e6f5f2;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1460" y="460" width="200" height="76" />
+        </mxCell>
+        <mxCell id="ok" value="" style="whiteSpace=wrap;html=0;fillColor=#e6f5f2;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;shape=ellipse;strokeWidth=3.2;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1685" y="478" width="36" height="36" />
+        </mxCell>
+        <mxCell id="guest" value="" style="whiteSpace=wrap;html=0;fillColor=#e9f1f8;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="88" y="56" width="46" height="18" />
+        </mxCell>
+        <mxCell id="guest2" value="" style="whiteSpace=wrap;html=0;fillColor=#e9f1f8;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="748" y="56" width="46" height="18" />
+        </mxCell>
+        <mxCell id="guest3" value="" style="whiteSpace=wrap;html=0;fillColor=#e9f1f8;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1290" y="56" width="150" height="18" />
+        </mxCell>
+        <mxCell id="guestfail" value="" style="whiteSpace=wrap;html=0;fillColor=#e9f1f8;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="530" y="56" width="165" height="18" />
+        </mxCell>
+        <mxCell id="note0" value="X — исключающий шлюз. Пунктир — сообщение между участниками." style="text;html=0;strokeColor=none;fillColor=none;align=left;fontSize=14;fontColor=#21384a;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="578" width="520.8" height="26" />
+        </mxCell>
+        <mxCell id="note1" value="Промежуточное событие: запрос завершения посещения." style="text;html=0;strokeColor=none;fillColor=none;align=left;fontSize=14;fontColor=#21384a;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="325" width="442.68" height="26" />
+        </mxCell>
+        <mxCell id="edge0" value="Запрос" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=open;endFill=0;dashed=1;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" edge="1" parent="1" source="guest" target="start">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="start" target="check">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="157.0" y="283.0" />
+              <mxPoint x="157.0" y="284.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="check" target="gate">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge3" value="Нет" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.0;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="gate" target="refuse">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="442" y="201" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="refuse" target="fail">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge5" value="Отказ" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=open;endFill=0;dashed=1;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.49696969696969695;exitY=0.0;entryX=0.49696969696969695;entryY=1.0;" edge="1" parent="1" source="refuse" target="guestfail">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge6" value="Да" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="gate" target="open">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="open" target="wait">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="724.0" y="284.0" />
+              <mxPoint x="724.0" y="283.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge8" value="Выход" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=open;endFill=0;dashed=1;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" edge="1" parent="1" source="guest2" target="wait">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="wait" target="endtime">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="817.0" y="283.0" />
+              <mxPoint x="817.0" y="284.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="endtime" target="calc">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="calc" target="pay">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge12" value="Оплата" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=open;endFill=0;dashed=1;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" edge="1" parent="1" source="guest3" target="pay">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="pay" target="paid">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge14" value="Нет" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;entryX=1.0;entryY=0.5;" edge="1" parent="1" source="paid" target="retry">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1522" y="428" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge15" value="Повтор" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.0;entryX=0.5;entryY=1.0;" edge="1" parent="1" source="retry" target="pay">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge16" value="Да" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.89;entryY=0.0;" edge="1" parent="1" source="paid" target="close">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1638" y="284" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="close" target="ok">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1672.5" y="498.0" />
+              <mxPoint x="1672.5" y="496.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

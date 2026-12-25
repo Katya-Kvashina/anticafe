@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="05_logical_er" name="Логическая модель данных">
+    <mxGraphModel page="1" pageWidth="1420" pageHeight="770" grid="1" gridSize="10" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#e9f1f8;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;Стол&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;PK Идентификатор&lt;br&gt;Вместимость&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=17;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="55" y="310" width="275" height="125" />
+        </mxCell>
+        <mxCell id="tar" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#e9f1f8;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;Тариф&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;PK Код тарифа&lt;br&gt;Наименование&lt;br&gt;Ставка за минуту&lt;br&gt;Предел стоимости&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=17;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="55" y="65" width="275" height="160" />
+        </mxCell>
+        <mxCell id="r" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#e9f1f8;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;Заявка&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;PK Номер заявки&lt;br&gt;Время обращения&lt;br&gt;Число гостей&lt;br&gt;FK Код тарифа&lt;br&gt;Состояние&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=17;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="420" y="65" width="305" height="185" />
+        </mxCell>
+        <mxCell id="v" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#e6f5f2;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;Посещение&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;PK Номер посещения&lt;br&gt;FK Номер заявки&lt;br&gt;FK Номер стола&lt;br&gt;Вход, выход&lt;br&gt;Оплачиваемые минуты&lt;br&gt;Ставка, предел (снимок)&lt;br&gt;Сумма, состояние&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=17;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="420" y="325" width="350" height="230" />
+        </mxCell>
+        <mxCell id="p" value="&lt;div style=&quot;text-align:center;font-weight:bold;background-color:#e6f5f2;padding:6px;border-bottom:1px solid #506a7d&quot;&gt;Оплата&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:8px;line-height:1.35&quot;&gt;PK Номер оплаты&lt;br&gt;FK Номер посещения&lt;br&gt;Время оплаты&lt;br&gt;Сумма&lt;br&gt;Способ&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=17;strokeWidth=1.7;rounded=0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="965" y="325" width="330" height="185" />
+        </mxCell>
+        <mxCell id="note0" value="PK — первичный ключ   FK — внешний ключ   UQ — уникальность" style="text;html=0;strokeColor=none;fillColor=none;align=left;fontSize=15;fontColor=#21384a;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="55" y="640" width="548.7" height="26" />
+        </mxCell>
+        <mxCell id="note1" value="Незавершённые посещения: один стол может принадлежать не более чем одному активному посещению." style="text;html=0;strokeColor=none;fillColor=none;align=left;fontSize=15;fontColor=#21384a;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="55" y="680" width="874.2" height="26" />
+        </mxCell>
+        <mxCell id="edge0" value="1 : 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=none;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.43243243243243246;" edge="1" parent="1" source="tar" target="r">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge1" value="1 : 0..1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=none;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;entryX=0.4357142857142857;entryY=0.0;" edge="1" parent="1" source="r" target="v">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge2" value="1 : 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=none;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.528;entryX=0.0;entryY=0.2217391304347826;" edge="1" parent="1" source="t" target="v">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge3" value="1 : 0..1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=none;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.41304347826086957;entryX=0.0;entryY=0.5135135135135135;" edge="1" parent="1" source="v" target="p">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

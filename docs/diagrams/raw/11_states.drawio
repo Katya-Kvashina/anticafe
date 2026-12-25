@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="11_states" name="Состояния заявки и посещения">
+    <mxGraphModel page="1" pageWidth="1200" pageHeight="620" grid="1" gridSize="10" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame0" value="Заявка" style="rounded=0;whiteSpace=wrap;html=0;verticalAlign=top;align=left;spacing=12;fontStyle=1;fontSize=16;fillColor=#f7fafc;strokeColor=#acbbc7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="36" width="1120" height="212" />
+        </mxCell>
+        <mxCell id="frame1" value="Посещение" style="rounded=0;whiteSpace=wrap;html=0;verticalAlign=top;align=left;spacing=12;fontStyle=1;fontSize=16;fillColor=#f7fafc;strokeColor=#acbbc7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="280" width="1120" height="300" />
+        </mxCell>
+        <mxCell id="start" value="" style="whiteSpace=wrap;html=0;fillColor=#21384a;strokeColor=#21384a;fontColor=#21384a;fontSize=16;strokeWidth=1.7;shape=ellipse;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="95" y="128" width="25" height="25" />
+        </mxCell>
+        <mxCell id="pending" value="pending" style="whiteSpace=wrap;html=0;fillColor=#e9f1f8;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=45;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="105" width="180" height="70" />
+        </mxCell>
+        <mxCell id="accepted" value="accepted" style="whiteSpace=wrap;html=0;fillColor=#e6f5f2;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=45;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="520" y="85" width="190" height="70" />
+        </mxCell>
+        <mxCell id="rejected" value="rejected" style="whiteSpace=wrap;html=0;fillColor=#fcebea;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=45;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="520" y="170" width="190" height="65" />
+        </mxCell>
+        <mxCell id="end1" value="" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;shape=doubleEllipse;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1030" y="185" width="36" height="36" />
+        </mxCell>
+        <mxCell id="a" value="active" style="whiteSpace=wrap;html=0;fillColor=#e6f5f2;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=45;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="125" y="375" width="190" height="76" />
+        </mxCell>
+        <mxCell id="wait" value="awaiting_payment" style="whiteSpace=wrap;html=0;fillColor=#fff3dc;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=45;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="430" y="375" width="255" height="76" />
+        </mxCell>
+        <mxCell id="paid" value="paid" style="whiteSpace=wrap;html=0;fillColor=#e6f5f2;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;rounded=1;arcSize=45;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="845" y="375" width="185" height="76" />
+        </mxCell>
+        <mxCell id="end2" value="" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#506a7d;fontColor=#21384a;fontSize=16;strokeWidth=1.7;shape=doubleEllipse;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1080" y="395" width="36" height="36" />
+        </mxCell>
+        <mxCell id="edge0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="start" target="pending">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="155.0" y="140.5" />
+              <mxPoint x="155.0" y="140.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge1" value="стол найден" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="pending" target="accepted">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="435" y="140" />
+              <mxPoint x="435" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge2" value="нет стола" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="pending" target="rejected">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="435" y="140" />
+              <mxPoint x="435" y="202.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="rejected" target="end1">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="870.0" y="202.5" />
+              <mxPoint x="870.0" y="203.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge4" value="создать посещение" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=open;endFill=0;dashed=1;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.5;entryY=0.0;" edge="1" parent="1" source="accepted" target="a">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="775" y="120" />
+              <mxPoint x="775" y="260" />
+              <mxPoint x="220" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge5" value="выход / расчёт" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="a" target="wait">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge6" value="оплата успешна" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="wait" target="paid">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="paid" target="end2">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge8" value="ошибка оплаты" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#506a7d;strokeWidth=1.8;endArrow=block;endFill=1;dashed=0;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;entryX=1.0;entryY=0.7236842105263158;" edge="1" parent="1" source="wait" target="wait">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="557.5" y="520" />
+              <mxPoint x="725" y="520" />
+              <mxPoint x="725" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,17 @@
+test_bad_end (test_simulator.SimulationTest.test_bad_end) ... ok
+test_cap (test_simulator.SimulationTest.test_cap) ... ok
+test_departure_priority (test_simulator.SimulationTest.test_departure_priority) ... ok
+test_empty_scenario (test_simulator.SimulationTest.test_empty_scenario) ... ok
+test_invalid_price (test_simulator.SimulationTest.test_invalid_price) ... ok
+test_no_table (test_simulator.SimulationTest.test_no_table) ... ok
+test_payment_retry (test_simulator.SimulationTest.test_payment_retry) ... ok
+test_reject_overlap (test_simulator.SimulationTest.test_reject_overlap) ... ok
+test_standard (test_simulator.SimulationTest.test_standard) ... ok
+test_strategies (test_simulator.SimulationTest.test_strategies) ... ok
+test_tie_break (test_simulator.SimulationTest.test_tie_break) ... ok
+test_validation (test_simulator.SimulationTest.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.007s
+
+OK

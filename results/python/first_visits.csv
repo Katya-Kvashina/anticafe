@@ -1,0 +1,12 @@
+id,arrival,size,duration,tariff,status,table_id,start,end,amount_kop
+1,0,2,60,standard,paid,1,0,60,36000
+2,0,6,95,capped,paid,3,0,95,228000
+3,3,3,155,capped,paid,4,3,158,180000
+4,5,2,45,standard,paid,2,5,50,27000
+5,7,5,80,standard,paid,6,7,87,120000
+6,10,1,30,standard,paid,5,10,40,9000
+7,20,3,70,standard,rejected,,,,0
+8,40,2,60,capped,paid,5,40,100,48000
+9,60,4,45,standard,paid,1,60,105,54000
+10,60,2,165,capped,paid,2,60,225,120000
+11,96,7,30,standard,rejected,,,,0
